@@ -20,11 +20,9 @@
 
 <!-- BADGES -->
 <p align="center">
-  <a href="https://github.com/sabiqa118?tab=followers">
-    <img src="https://img.shields.io/github/followers/sabiqa118?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1F1F2E&color=EF93C4" alt="GitHub followers" />
+  <a>
   </a>
-  <a href="https://github.com/sabiqa118/financial-board-fraud-detection/stargazers">
-    <img src="https://img.shields.io/github/stars/sabiqa118/financial-board-fraud-detection?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1F1F2E&color=FF69B4" alt="GitHub stars" />
+  <a>
   </a>
   <img src="https://komarev.com/ghpvc/?username=sabiqa118&style=for-the-badge&label=Profile+Views&labelColor=1F1F2E&color=EF93C4" alt="Profile views" />
 </p>
@@ -58,13 +56,10 @@
 <br/>
 
 <!-- TECH STACK -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,sklearn,pytorch,git,github,vscode&theme=dark&perline=6">
-    <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,git,github,vscode&theme=light&perline=6" alt="Tech stack icons" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,git,github,vscode" alt="Tech stack icons" />
   <br/>
   <img src="https://img.shields.io/badge/pandas-EF93C4?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-FF69B4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
@@ -96,22 +91,6 @@
 | **[Habit Tracker + Sentiment Analysis](https://github.com/sabiqa118/Habit-Tracker-Sentiment-Analysis)** | Habit app that analyses journal entries with an NLP model | Python, Hugging Face, Next.js | 📅 Planned |
 
 </div>
-
-<br/>
-
-<!-- GITHUB STATS -->
-<h2 align="center">GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sabiqa118&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakNum=FF69B4&currStreakLabel=EF93C4&sideNums=FF69B4&sideLabels=EF93C4&dates=EF93C4&stroke=F8BBD0" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sabiqa118&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&title_color=FF69B4&hide_border=true">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabiqa118&bg_color=FFFFFF&color=FF69B4&line=EF93C4&point=FF69B4&area=true&area_color=F8BBD0&title_color=FF69B4&hide_border=true" alt="Contribution activity graph" width="100%" />
-  </picture>
-</p>
 
 <br/>
 
