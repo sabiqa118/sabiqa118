@@ -53,7 +53,6 @@ I enjoy turning data into working products: from cleaning datasets and training 
     <td>Git, GitHub, Jupyter, Streamlit</td>
   </tr>
 </table>
-<br clear="all" />
 
 ## Projects
 
