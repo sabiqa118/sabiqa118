@@ -23,7 +23,7 @@ I enjoy turning data into working products: from cleaning datasets and training 
 
 - **Studies:** B.Sc. Artificial Intelligence, Deggendorf Institute of Technology (expected graduation: 2029)
 - **Currently building:** a personal finance dashboard with fraud detection (Python, scikit-learn, Next.js)
-- **Currently learning:** [pandas, scikit-learn, SQL, PyTorch basics]
+- **Currently learning:** PyTorch basics, ML
 - **Languages:** English (C2) · German (B1) · Urdu (Native)
 - **Looking for:** Praktikum / Werkstudentenstelle in Data Science or Machine Learning
 - **Work authorisation:** student visa with work permission
@@ -41,7 +41,7 @@ I enjoy turning data into working products: from cleaning datasets and training 
 | Area | Tools |
 |---|---|
 | *Languages* | Python, SQL |
-| *Data & ML* | pandas, NumPy, scikit-learn, Matplotlib, Seaborn |
+| *Data & ML* | pandas, NumPy, scikit-learn, Matplotlib, Seaborn, PyTorch (learning) |
 | *Tools* | Git, GitHub, Jupyter, Streamlit |
 
 ---
