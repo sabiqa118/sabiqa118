@@ -1,14 +1,3 @@
-<!--
-  SETUP NOTES (delete this block when done)
-  1. Repo: sabiqa118/sabiqa118 (public). This file is its README.md.
-  2. Needed in the art/ folder: header-dark.svg, header-light.svg (from the banner
-     generator) and about.png (your photo, square or portrait, about 600px wide).
-  3. SNAKE: save the workflow at the bottom as .github/workflows/snake.yml, then
-     Actions > "Generate Snake" > Run workflow (once).
-  4. Optional social badges (X, Instagram, TikTok, YouTube) are commented out in the
-     Connect section. Uncomment only the ones you really use and add your handle.
--->
-
 <div align="center">
 
 <!-- BANNER (light / dark) -->
@@ -94,7 +83,7 @@
 <br/>
 
 <!-- PROJECTS -->
-<h2 align="center">🚀 Projects</h2>
+<h2 align="center">Projects</h2>
 
 <p align="center"><sub>My portfolio is growing. Each finished project includes a README with the problem, method, results and a demo.</sub></p>
 
@@ -111,7 +100,7 @@
 <br/>
 
 <!-- GITHUB STATS -->
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=sabiqa118&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakNum=FF69B4&currStreakLabel=EF93C4&sideNums=FF69B4&sideLabels=EF93C4&dates=EF93C4&stroke=F8BBD0" alt="GitHub streak" />
@@ -127,7 +116,7 @@
 <br/>
 
 <!-- CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 Contribution Snake</h2>
+<h2 align="center">Contribution Snake</h2>
 
 <p align="center">
   <picture>
@@ -141,7 +130,7 @@
 <br/>
 
 <!-- CONNECT -->
-<h2 align="center">🌸 Let's Connect</h2>
+<h2 align="center">Let's Connect</h2>
 
 <p align="center">I'm happy to hear about internships, working-student roles and projects.</p>
 
