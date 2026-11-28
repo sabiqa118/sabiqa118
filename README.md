@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=170&section=header&text=[Your%20Name]&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=170&section=header&text=[Sabiqa%20Zehra]&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="header banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2F81F7&center=true&vCenter=true&width=520&lines=B.Sc.+Artificial+Intelligence+Student;Python+%7C+Data+Science+%7C+Machine+Learning;Seeking+Praktikum+%2F+Werkstudent+in+Germany" alt="typing animation" />
