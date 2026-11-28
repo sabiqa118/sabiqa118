@@ -9,8 +9,6 @@
 
 <br/>
 
-<h1 align="center">Hey there, I'm Sabiqa Zehra </h1>
-
 <!-- TYPING ANIMATION -->
 <p align="center">
   <a href="https://git.io/typing-svg">
