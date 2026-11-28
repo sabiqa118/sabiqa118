@@ -30,16 +30,25 @@ I enjoy turning data into working products: from cleaning datasets and training 
 ---
 
 ## Tech stack
-<p>
-  <img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,pytorch,git,github,vscode" alt="tech stack icons" />
-</p>
-
+<table border="0" align="left" style="margin: 0; padding: 0;">
+  <tr>
+    <td style="padding: 0; vertical-align: middle;">
+      <img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,pytorch,git,github,vscode" alt="tech stack icons" />
+    </td>
+  </tr>
+  <tr>
+    <td style="padding: 10px 0 0 0;">
+      
 | Area | Tools |
 |---|---|
 | **Languages** | Python, [SQL] |
 | **Data & ML** | pandas, NumPy, scikit-learn, [Matplotlib / Seaborn] |
 | **Tools** | Git, GitHub, Jupyter, [Streamlit] |
 
+    </td>
+  </tr>
+</table>
+<br clear="all" />
 ---
 
 ## Projects
