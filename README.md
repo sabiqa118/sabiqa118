@@ -8,9 +8,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/[your-linkedin]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/syeda-sabiqazehra-187897306"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.xing.com/profile/[your-xing]"><img src="https://img.shields.io/badge/XING-006567?style=for-the-badge&logo=xing&logoColor=white" alt="XING"/></a>
-<a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:syedasabiqazehra015@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -61,7 +61,7 @@ I enjoy turning data into working products: from cleaning datasets and training 
 ## Contact
 
 I'm happy to hear about internships, working-student roles and projects.
-Reach me on [LinkedIn](www.linkedin.com/in/syeda-sabiqazehra-187897306) or at **syedasabiqazehra015@gmail.com**.
+Reach me on [LinkedIn](https://www.linkedin.com/in/syeda-sabiqazehra-187897306) or at **syedasabiqazehra015@gmail.com**.
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f81f7,100:0d1117&height=100&section=footer" alt="footer" />
