@@ -48,7 +48,7 @@
       </ul>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="./art/about.png" alt="Sabiqa Zehra" width="100%" />
+      <img src="./art/about.jpeg" alt="Sabiqa Zehra" width="100%" />
     </td>
   </tr>
 </table>
