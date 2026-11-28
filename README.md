@@ -31,10 +31,10 @@
 
 </div>
 
-<!-- ABOUT ME (65% text / 35% image) -->
+<!-- ABOUT ME -->
 <table align="center" width="100%">
   <tr>
-    <td width="65%" valign="middle">
+    <td valign="middle">
       <h2> About Me</h2>
       <p>I'm a 3rd-semester <b>B.Sc. Artificial Intelligence</b> student at <b>Deggendorf Institute of Technology</b> in Germany. I enjoy turning data into working products: from cleaning datasets and training models to shipping a small app around them.</p>
       <ul>
@@ -47,13 +47,8 @@
         <li> <b>Reach me:</b> syedasabiqazehra015@gmail.com</li>
       </ul>
     </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="./art/about.jpeg" alt="Sabiqa Zehra" width="100%" />
-    </td>
   </tr>
 </table>
-
-<br/>
 
 <!-- TECH STACK -->
 <h2 align="center">Tech Stack</h2>
@@ -125,7 +120,7 @@
 </p>
 
 <p align="center">
-  <sub>Thanks for stopping by ✨</sub>
+  <sub>Thanks for stopping by <3 </sub>
 </p>
 
 <!-- FOOTER -->
