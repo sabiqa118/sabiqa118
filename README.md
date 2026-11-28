@@ -31,32 +31,20 @@ I enjoy turning data into working products: from cleaning datasets and training 
 
 ## Tech stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,pytorch,git,github,vscode" alt="tech stack icons" />
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,git,github,vscode" alt="tech stack icons" />
+<br/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+</p>
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left">Area</th>
-      <th align="left">Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Languages</strong></td>
-      <td>Python, SQL</td>
-    </tr>
-    <tr>
-      <td><strong>Data & ML</strong></td>
-      <td>pandas, NumPy, scikit-learn, Matplotlib / Seaborn</td>
-    </tr>
-    <tr>
-      <td><strong>Tools</strong></td>
-      <td>Git, GitHub, Jupyter, Streamlit</td>
-    </tr>
-  </tbody>
-</table>
+| Area | Tools |
+|---|---|
+| *Languages* | Python, SQL |
+| *Data & ML* | pandas, NumPy, scikit-learn, Matplotlib, Seaborn |
+| *Tools* | Git, GitHub, Jupyter, Streamlit |
+
+---
 
 ## Projects
 
