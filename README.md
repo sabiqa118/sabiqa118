@@ -45,11 +45,9 @@ I enjoy turning data into working products: from cleaning datasets and training 
 | **Data & ML** | pandas, NumPy, scikit-learn, [Matplotlib / Seaborn] |
 | **Tools** | Git, GitHub, Jupyter, [Streamlit] |
 
-    </td>
   </tr>
 </table>
 <br clear="all" />
----
 
 ## Projects
 
