@@ -79,8 +79,8 @@
 
 | Project | What it does | Tech | Status |
 |---|---|---|---|
-| **[Finance Dashboard + Fraud Detection](https://github.com/sabiqa118/financial-board-fraud-detection)** | Dashboard that visualises spending and flags suspicious transactions with an ML model | Python, scikit-learn, Streamlit | 🔨 In progress |
-| **[Neural Network from Scratch](https://github.com/sabiqa118/neural-network-from-scratch)** | Small neural net in pure NumPy with loss curves and gradient descent visualisation | Python, NumPy, Matplotlib | 📅 Planned |
+| **[Fraud Detection + Analytics Dashboard](https://github.com/sabiqa118/financial-board-fraud-detection)** | XGBoost fraud model (PR-AUC 0.88) with a live Streamlit dashboard | Python, scikit-learn, XGBoost, Streamlit | ✅ [Live demo](https://financial-fraud-detection-sabiqxa.streamlit.app/) |
+| **[Neural Network from Scratch](https://github.com/sabiqa118/neural-network-from-scratch)** | Small neural net in pure NumPy with loss curves and gradient descent visualisation | Python, NumPy, Matplotlib | Currently Building |
 | **[Habit Tracker + Sentiment Analysis](https://github.com/sabiqa118/Habit-Tracker-Sentiment-Analysis)** | Habit app that analyses journal entries with an NLP model | Python, Hugging Face, Next.js | 📅 Planned |
 
 </div>
