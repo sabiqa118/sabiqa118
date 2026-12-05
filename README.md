@@ -37,7 +37,7 @@
       <p>I'm a 3rd-semester <b>B.Sc. Artificial Intelligence</b> student at <b>Deggendorf Institute of Technology</b> in Germany. I enjoy turning data into working products: from cleaning datasets and training models to shipping a small app around them.</p>
       <ul>
         <li> <b>Studies:</b> B.Sc. Artificial Intelligence, Deggendorf Institute of Technology (expected graduation: 2029)</li>
-        <li> <b>Currently building:</b> a personal finance dashboard with fraud detection (Python, scikit-learn, Streamlit)</li>
+        <li> <li> <b>Currently building:</b> a neural network from scratch in NumPy</li>
         <li> <b>Currently learning:</b> PyTorch basics, machine learning</li>
         <li> <b>Looking for:</b> Praktikum / Werkstudentenstelle in Data Science or Machine Learning</li>
         <li> <b>Languages:</b> English (C2) · German (B1) · Urdu (Native)</li>
@@ -52,7 +52,7 @@
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,git,github,vscode" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=py,sklearn,pytorch,ts,fastapi,nextjs,postgres,git,github,vscode" alt="Tech stack icons" />
   <br/>
   <img src="https://img.shields.io/badge/pandas-EF93C4?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-FF69B4?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
@@ -62,9 +62,10 @@
 
 | Area | Tools |
 |---|---|
-| *Languages* | Python, SQL |
-| *Data & ML* | pandas, NumPy, scikit-learn, Matplotlib, Seaborn, PyTorch (learning) |
-| *Tools* | Git, GitHub, Jupyter, Streamlit |
+| *Languages* | Python, SQL, TypeScript |
+| *Data & ML* | pandas, NumPy, scikit-learn, XGBoost, Matplotlib, Seaborn, PyTorch (learning) |
+| *Web & APIs* | FastAPI, Next.js, PostgreSQL |
+| *Tools* | Git, GitHub, GitHub Actions, Jupyter, Streamlit, Vercel, Render |
 
 </div>
 
@@ -79,7 +80,7 @@
 
 | Project | What it does | Tech | Status |
 |---|---|---|---|
-| **[Fraud Detection + Analytics Dashboard](https://github.com/sabiqa118/financial-board-fraud-detection)** | XGBoost fraud model (PR-AUC 0.88) with a live Streamlit dashboard | Python, scikit-learn, XGBoost, Streamlit | [Live](https://financial-fraud-detection-sabiqxa.streamlit.app/) |
+| **[Fraud-Guard: Finance Dashboard + Fraud Detection](https://github.com/sabiqa118/financial-board-fraud-detection)** | Personal finance dashboard that asks "Is this you?" on unusual spending. XGBoost with customer-history features (PR-AUC 0.88 → 0.98 on a time-based test set), plain-language explanations, feedback loop, CI | Python, XGBoost, FastAPI, PostgreSQL, Next.js | [Live](https://financial-board-fraud-detection.vercel.app) · [v1 dashboard](https://financial-fraud-detection-sabiqxa.streamlit.app/) |
 | **[Neural Network from Scratch](https://github.com/sabiqa118/neural-network-from-scratch)** | Small neural net in pure NumPy with loss curves and gradient descent visualisation | Python, NumPy, Matplotlib | Currently Building |
 | **[Habit Tracker + Sentiment Analysis](https://github.com/sabiqa118/Habit-Tracker-Sentiment-Analysis)** | NLP habit journal: RoBERTa vs VADER evaluated on hand-labeled data, bootstrap statistics, Supabase Auth + RLS | Next.js, FastAPI, Hugging Face, PostgreSQL, Cloud Run | [Live](https://habit-tracker-sentiment-analysis.vercel.app) |
 
