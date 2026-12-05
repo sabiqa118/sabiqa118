@@ -37,7 +37,7 @@
       <p>I'm a 3rd-semester <b>B.Sc. Artificial Intelligence</b> student at <b>Deggendorf Institute of Technology</b> in Germany. I enjoy turning data into working products: from cleaning datasets and training models to shipping a small app around them.</p>
       <ul>
         <li> <b>Studies:</b> B.Sc. Artificial Intelligence, Deggendorf Institute of Technology (expected graduation: 2029)</li>
-        <li> <li> <b>Currently building:</b> a neural network from scratch in NumPy</li>
+        <li> <b>Currently building:</b> a neural network from scratch in NumPy</li>
         <li> <b>Currently learning:</b> PyTorch basics, machine learning</li>
         <li> <b>Looking for:</b> Praktikum / Werkstudentenstelle in Data Science or Machine Learning</li>
         <li> <b>Languages:</b> English (C2) · German (B1) · Urdu (Native)</li>
