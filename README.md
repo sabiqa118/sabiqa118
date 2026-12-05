@@ -107,7 +107,7 @@
 <p align="center">I'm happy to hear about internships, working-student roles and projects.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/syeda-sabiqazehra-187897306"><img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/syeda-sabiqa-zehra"><img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:syedasabiqazehra015@gmail.com"><img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <!-- OPTIONAL: uncomment the ones you use and replace the handle
   <a href="https://x.com/[YOUR_X_HANDLE]"><img src="https://img.shields.io/badge/X-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
