@@ -79,9 +79,9 @@
 
 | Project | What it does | Tech | Status |
 |---|---|---|---|
-| **[Fraud Detection + Analytics Dashboard](https://github.com/sabiqa118/financial-board-fraud-detection)** | XGBoost fraud model (PR-AUC 0.88) with a live Streamlit dashboard | Python, scikit-learn, XGBoost, Streamlit | ✅ [Live demo](https://financial-fraud-detection-sabiqxa.streamlit.app/) |
+| **[Fraud Detection + Analytics Dashboard](https://github.com/sabiqa118/financial-board-fraud-detection)** | XGBoost fraud model (PR-AUC 0.88) with a live Streamlit dashboard | Python, scikit-learn, XGBoost, Streamlit | [Live](https://financial-fraud-detection-sabiqxa.streamlit.app/) |
 | **[Neural Network from Scratch](https://github.com/sabiqa118/neural-network-from-scratch)** | Small neural net in pure NumPy with loss curves and gradient descent visualisation | Python, NumPy, Matplotlib | Currently Building |
-| **[Habit Tracker + Sentiment Analysis](https://github.com/sabiqa118/Habit-Tracker-Sentiment-Analysis)** | Habit app that analyses journal entries with an NLP model | Python, Hugging Face, Next.js | 📅 Planned |
+| **[Habit Tracker + Sentiment Analysis](https://github.com/sabiqa118/Habit-Tracker-Sentiment-Analysis)** | NLP habit journal: RoBERTa vs VADER evaluated on hand-labeled data, bootstrap statistics, Supabase Auth + RLS | Next.js, FastAPI, Hugging Face, PostgreSQL, Cloud Run | [Live](https://habit-tracker-sentiment-analysis.vercel.app) |
 
 </div>
 
